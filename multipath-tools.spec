@@ -26,10 +26,10 @@
 Summary:	Tools to manage multipathed devices with the device-mapper
 Name:		multipath-tools
 Version:	0.15.0
-Release:	1
+Release:	2
 License:	GPLv2
 Group:		System/Kernel and hardware
-Url:		https://christophe.varoqui.free.fr/
+Url:		http://christophe.varoqui.free.fr/
 Source0:	https://github.com/opensvc/multipath-tools/archive/%{version}.tar.gz
 Source1:	multipath.conf
 BuildRequires:	make
